@@ -2,6 +2,6 @@
 
 TyphiNET is a web application for creating global- and country-level data visualisations of genome-derived metrics of public health utility for the bacterial pathogen Salmonella Typhi (S. Typhi), the causative agent of typhoid fever.
 
-This wiki explains how to use the TyphiNET dashboard via a web browser.  The live version of TyphiNET [here](http://typhi.net/). 
+This wiki explains how to use the [TyphiNET dashboard](http://typhi.net/) via a web browser.
 
-TyphiNET is implemented as a MERN (MongoDB, Express, React, Node.js) stack Javascript application, the code is available in [this repository and](https://github.com/zadyson/TyphiNET) the README contains further information for users wishing to install or modify the code.
+TyphiNET is implemented as a MERN (MongoDB, Express, React, Node.js) stack Javascript application, the code is available in [this repository](https://github.com/zadyson/TyphiNET) and the README contains further information for users wishing to install or modify the code.
