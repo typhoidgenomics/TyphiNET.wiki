@@ -1,4 +1,4 @@
-![TyphiNET_logo_04112020](https://user-images.githubusercontent.com/8507671/176471314-65305421-b35f-4118-b585-8eec92de9fe2.jpg)
+<img src="https://user-images.githubusercontent.com/8507671/176471314-65305421-b35f-4118-b585-8eec92de9fe2.jpg" width=70%>
 
 TyphiNET is a web application for creating global- and country-level data visualisations of genome-derived metrics of public health utility for the bacterial pathogen Salmonella Typhi (S. Typhi), the causative agent of typhoid fever.
 
