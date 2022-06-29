@@ -11,6 +11,8 @@ TyphiNET is implemented as a MERN (MongoDB, Express, React, Node.js) stack Javas
 
 
 
+
+
 <h3>Citing TyphiNET</h3>
 A manuscript is in preparation. In the meantime, if you use the TyphiNET dashboard in your research, please cite it via this DOI::
 Dyson, Cerderia and Holt. (2022). TyphiNET v1.2.1.  DOI: 10.5281/zenodo.6014236
@@ -29,4 +31,4 @@ Those wishing to contribute data are encouraged to deposit their data in Pathoge
 
 
 <h3>Funding acknowledgement</h3>
-This project has received funding from the Wellcome Trust (Open Research Fund, 219692/Z/19/Z) and the European Union's Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement No 845681. 
+This project has received funding from the Wellcome Trust (Open Research Fund, 219692/Z/19/Z) and the European Union's Horizon 2020 research and innovation programme under the Marie Sklodowska-Curie grant agreement No 845681. <img src="https://user-images.githubusercontent.com/8507671/153406979-9462c466-5a65-469e-adb6-14e271fd9e21.jpg" height="30" />
