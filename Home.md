@@ -1,7 +1,15 @@
 <img src="https://user-images.githubusercontent.com/8507671/176471314-65305421-b35f-4118-b585-8eec92de9fe2.jpg" width=60%>
 
-TyphiNET is a web application for creating global- and country-level data visualisations of genome-derived metrics of public health utility for the bacterial pathogen Salmonella Typhi (S. Typhi), the causative agent of typhoid fever.
+TyphiNET is a web application for viewing genome-derived data on antimicrobial resistance (AMR) and lineage variants (genotypes), for the typhoid fever pathogen _Salmonella Typhi_. 
 
-This wiki explains how to use the [TyphiNET dashboard](http://typhi.net/) via a web browser.
+## Dashboard user guide
+This wiki explains how to use the [TyphiNET dashboard](http://typhi.net/) (hosted at [http://typhi.net/](http://typhi.net/)) via a web browser. The dashboard is regularly updated with Typhi genome data drawn from non-targeted sampling frames, curated by contributors to the [Global Typhoid Genomics Consortium](https://www.typhoidgenomics.org/) (GTGC) and uploaded to the [Typhi Pathogenwatch](https://pathogen.watch/) platform for consistent analysis of genotypes and antimicrobial resistance (AMR) determinants (see Data sources and definitions for more info).
 
-TyphiNET is implemented as a MERN (MongoDB, Express, React, Node.js) stack Javascript application, the code is available in [this repository](https://github.com/zadyson/TyphiNET) and the README contains further information for users wishing to install or modify the code.
+### Interactive data visualisation
+The TyphiNET dashboard can be viewed at [http://typhi.net/](http://typhi.net/). The numbers at the top of the dashboard indicate the total number of genomes and genotypes currently available in the dashboard, which are used for prevalence estimates and visualisations in TyphiNET. You can further filter by time period or data source (local or travel-associated) (see Filtering for more info). The map view shows the global distribution of AMR, genotypes, and sample sizes by country. Click a country to view details of national annual AMR and genotype prevalence, and the distribution of resistances and underlying determinants within genotypes. See Plots for more details.
+
+### Data downloads
+The full TyphiNET database (CSV format) is available for download at the bottom of the dashboard. Note this includes the full set of GTGC curated Typhi genomes, including those from targeted sampling frames; however only data from non-targeted sampling frames, suitable for estimation of national annual genotype and AMR prevalences, are included in TyphiNET dashboard visualisations. The date of last database update is shown at the bottom of the dashboard. You can also download individual plots, or reports of current views; see Downloads for more info.
+
+## Dashboard Code
+The code to run your own version of the dashboard is also available in this repository, see the README for install info.
