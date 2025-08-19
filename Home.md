@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/8507671/176471314-65305421-b35f-4118-b585-8eec92de9fe2.jpg" width=60%>
 
-TyphiNET is a web application for viewing genome-derived data on antimicrobial resistance (AMR) and lineage variants (genotypes), for the typhoid fever pathogen _Salmonella Typhi_. 
+TyphiNET is a web application for viewing genome-derived data on antimicrobial resistance (AMR) and lineage variants (genotypes), for the typhoid fever pathogen _Salmonella Typhi_. It is described in the paper, [Dyson et al, Genome Medicine 2025](https://doi.org/10.1186/s13073-025-01470-4).
 
 ## Dashboard user guide
 This wiki explains how to use the [TyphiNET dashboard](https://www.typhi.net/) (hosted at [https://www.typhi.net/](https://www.typhi.net/)) via a web browser. The dashboard is regularly updated with [Typhi genome data](https://github.com/typhoidgenomics/TyphiNET/wiki/1.-Data-sources-and-definitions#data-sources) drawn from non-targeted sampling frames, curated by contributors to the [Global Typhoid Genomics Consortium](https://www.typhoidgenomics.org/) (GTGC) as described in [this paper](https://doi.org/10.7554/eLife.85867), and uploaded to the [Typhi Pathogenwatch](https://pathogen.watch/) platform for consistent analysis of genotypes and antimicrobial resistance (AMR) determinants (see [Data sources and definitions](1.-Data-sources-and-definitions) for more info).
